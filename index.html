@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============ SEO LOCAL ============ -->
+  <title>GS Cosméticos Profissional | Distribuidora B2B de Cosméticos Capilares em Maceió - AL</title>
+  <meta name="description" content="Distribuidora oficial de cosméticos capilares para salões em Alagoas. Produtos 100% originais, entrega rápida em Maceió e interior. Pedido via WhatsApp." />
+  <meta name="keywords" content="distribuidora cosméticos Maceió, cosméticos capilares Alagoas, atacado cosméticos, produtos profissionais salão, GS Cosméticos" />
+  <meta name="author" content="GS Cosméticos Profissional" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.gscosmeticos.com.br/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="GS Cosméticos Profissional — Distribuidora B2B em Maceió/AL" />
+  <meta property="og:description" content="Abasteça seu salão com produtos 100% originais e entrega rápida em Alagoas." />
+  <meta property="og:url" content="https://www.gscosmeticos.com.br/" />
+  <meta property="og:image" content="https://www.gscosmeticos.com.br/assets/img/og-image.jpg" />
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "GS Cosméticos Profissional",
+    "image": "https://www.gscosmeticos.com.br/assets/img/og-image.jpg",
+    "url": "https://www.gscosmeticos.com.br",
+    "telephone": "+5582988021158",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bairro Antares",
+      "addressLocality": "Maceió",
+      "addressRegion": "AL",
+      "addressCountry": "BR"
+    },
+    "areaServed": "Alagoas",
+    "description": "Distribuidora B2B de cosméticos capilares para salões em Alagoas."
+  }
+  </script>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'gs-black': '#0A0A0A',
+            'gs-dark': '#1A1A1A',
+            'gs-gold': '#C9A961',
+            'gs-gold-light': '#E8D9A8',
+            'gs-silver': '#C0C0C0',
+            'gs-offwhite': '#F8F6F1'
+          },
+          fontFamily: {
+            'serif': ['Playfair Display', 'serif'],
+            'sans': ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="font-sans bg-gs-offwhite text-gs-black antialiased">
+
+  <!-- ============================================================
+       BARRA SUPERIOR — URGÊNCIA LOGÍSTICA
+  ============================================================ -->
+  <div class="bg-gs-black text-gs-gold-light text-xs md:text-sm text-center py-2 px-4 tracking-wide">
+    <span class="inline-block">⚡ Entrega Rápida em Maceió e Envio Programado para Todos os Municípios de Alagoas</span>
+  </div>
+
+  <!-- ============================================================
+       HEADER / NAV
+  ============================================================ -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-200">
+    <nav class="max-w-7xl mx-auto flex items-center justify-between px-4 md:px-8 py-4">
+
+      <!-- Logo -->
+      <a href="#" class="flex flex-col leading-none">
+        <span class="font-serif text-2xl md:text-3xl font-bold tracking-tight text-gs-black">GS<span class="text-gs-gold">.</span></span>
+        <span class="text-[10px] md:text-xs tracking-[0.25em] text-gray-500 uppercase">Cosméticos Profissional</span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
+        <li><a href="#porque" class="hover:text-gs-gold transition">Por que a GS?</a></li>
+        <li><a href="#catalogo" class="hover:text-gs-gold transition">Catálogo & Pedidos</a></li>
+        <li><a href="#parceiros" class="hover:text-gs-gold transition">Parceiros</a></li>
+        <li><a href="#eventos" class="hover:text-gs-gold transition">Eventos</a></li>
+      </ul>
+
+      <!-- CTAs -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/5582988021158?text=Ol%C3%A1%2C%20quero%20falar%20com%20um%20consultor%20GS"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-2 border border-gs-black text-gs-black text-xs md:text-sm font-semibold px-4 py-2 rounded-full hover:bg-gs-black hover:text-white transition">
+          Consultor WhatsApp
+        </a>
+        <button id="cart-toggle"
+                type="button"
+                aria-label="Abrir carrinho de pedidos"
+                class="relative inline-flex items-center gap-2 bg-gs-black text-white text-xs md:text-sm font-semibold px-4 py-2 rounded-full hover:bg-gs-gold hover:text-gs-black transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+          <span class="hidden sm:inline">Meu Pedido</span>
+          <span id="cart-count" class="absolute -top-1 -right-1 bg-gs-gold text-gs-black text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         DOBRA 1 — HERO (Otimizado para Mobile e Desktop)
+    ============================================================ -->
+    <section class="relative bg-gs-offwhite flex flex-col-reverse md:min-h-[85vh] md:flex-row md:items-center">
+
+      <!-- IMAGEM DE FUNDO (No celular, ela fica na parte de baixo. No PC, vira fundo inteiro) -->
+      <div class="relative w-full h-[45vh] md:absolute md:inset-0 md:h-full z-0">
+        <img src="assets/img/hero-modelo-fundo.png"
+             alt="Tratamento profissional para cabelos - GS Cosméticos"
+             class="w-full h-full object-cover object-top md:object-center" />
+
+        <!-- Gradiente de transição -->
+        <div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent md:bg-gradient-to-r md:from-white/95 md:via-white/70 md:to-transparent"></div>
+      </div>
+
+      <!-- CONTEÚDO DE TEXTO -->
+      <div class="max-w-7xl mx-auto w-full relative z-10 px-4 md:px-8 py-10 md:py-24">
+        <div class="max-w-2xl">
+          <span class="inline-block bg-gs-black text-gs-gold text-[10px] md:text-xs font-bold tracking-[0.2em] px-4 py-1.5 rounded-full uppercase mb-6">
+            Distribuidora Oficial para Salões em Alagoas
+          </span>
+
+          <h1 class="font-serif text-3xl md:text-6xl font-bold leading-tight text-gs-black mb-6">
+            Abasteça seu Salão com <span class="text-gs-gold">Alta Performance</span> e Entrega Rápida em Alagoas.
+          </h1>
+
+          <p class="text-sm md:text-lg text-gray-800 leading-relaxed mb-8">
+            Chega de perder agendamentos esperando frete de fora do estado ou arriscar com produtos sem procedência. A GS Cosméticos Profissional entrega linhas <strong>originais de fábrica</strong> direto na sua bancada em Maceió e no interior.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 mb-10">
+            <a href="#catalogo" class="inline-flex items-center justify-center bg-gs-black text-white font-semibold px-8 py-3.5 md:py-4 rounded-full hover:bg-gs-gold hover:text-gs-black transition text-center">
+              Montar Pedido no Catálogo
+            </a>
+            <a href="https://wa.me/5582988021158?text=Ol%C3%A1%2C%20quero%20receber%20a%20tabela%20de%20pre%C3%A7os%20GS"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center justify-center border-2 border-gs-black text-gs-black font-semibold px-8 py-3.5 md:py-4 rounded-full hover:bg-gs-black hover:text-white transition bg-white/50 backdrop-blur-sm text-center">
+              Pedir Tabela no WhatsApp
+            </a>
+          </div>
+
+          <!-- Trust badges -->
+          <div class="grid grid-cols-3 gap-2 md:gap-4 border-t border-gray-300 pt-6">
+            <div class="text-left">
+              <p class="font-serif text-sm md:text-lg font-bold text-gs-black">100% Original</p>
+              <p class="text-[10px] md:text-xs text-gray-600">Direto da fábrica</p>
+            </div>
+            <div class="text-left">
+              <p class="font-serif text-sm md:text-lg font-bold text-gs-black">Maceió & Interior</p>
+              <p class="text-[10px] md:text-xs text-gray-600">Logística estadual</p>
+            </div>
+            <div class="text-left">
+              <p class="font-serif text-sm md:text-lg font-bold text-gs-black">Maceió Beauty</p>
+              <p class="text-[10px] md:text-xs text-gray-600">Expositor oficial</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloco de segmentação -->
+    <div class="bg-gs-offwhite max-w-7xl mx-auto px-4 md:px-8 pb-12">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
+        <div class="bg-white border border-gray-200 rounded-2xl p-4 text-center hover:border-gs-gold transition">
+          <p class="font-semibold text-sm">💇 Salões de Beleza</p>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-2xl p-4 text-center hover:border-gs-gold transition">
+          <p class="font-semibold text-sm">💅 Cabeleireiros</p>
+        </div>
+        <div class="bg-white border border-gray-200 rounded-2xl p-4 text-center hover:border-gs-gold transition">
+          <p class="font-semibold text-sm">🧴 Terapeutas Capilares</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         DOBRA 2 — PILARES
+    ============================================================ -->
+    <section id="porque" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <p class="text-gs-gold font-semibold text-sm tracking-[0.2em] uppercase mb-3">Por que comprar da GS?</p>
+          <h2 class="font-serif text-3xl md:text-5xl font-bold text-gs-black mb-4">Pilares de Autoridade e Logística</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-gs-offwhite rounded-2xl p-6 border-t-4 border-gs-gold hover:shadow-lg transition">
+            <p class="font-serif text-4xl font-bold text-gs-gold mb-3">01</p>
+            <h3 class="font-semibold text-lg mb-2">Reposição Sem Atraso</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">Estoque local em Maceió (Antares) para entrega rápida na capital e envio ágil para Arapiraca, Palmeira, Penedo e todo o estado.</p>
+          </article>
+          <article class="bg-gs-offwhite rounded-2xl p-6 border-t-4 border-gs-gold hover:shadow-lg transition">
+            <p class="font-serif text-4xl font-bold text-gs-gold mb-3">02</p>
+            <h3 class="font-semibold text-lg mb-2">Margem Real no Salão</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">Embalagens profissionais de alto rendimento para lavatório e linha Home Care com excelente margem de lucro na revenda.</p>
+          </article>
+          <article class="bg-gs-offwhite rounded-2xl p-6 border-t-4 border-gs-gold hover:shadow-lg transition">
+            <p class="font-serif text-4xl font-bold text-gs-gold mb-3">03</p>
+            <h3 class="font-semibold text-lg mb-2">Suporte Técnico Direto</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">Orientação sobre ativos, teste de mecha, compatibilidade química e protocolo de aplicação antes e depois da compra.</p>
+          </article>
+          <article class="bg-gs-offwhite rounded-2xl p-6 border-t-4 border-gs-gold hover:shadow-lg transition">
+            <p class="font-serif text-4xl font-bold text-gs-gold mb-3">04</p>
+            <h3 class="font-semibold text-lg mb-2">Pedido em 1 Minuto</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">Selecione os produtos abaixo e envie sua lista pronta direto para o WhatsApp da nossa equipe comercial.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DOBRA 3 — CATÁLOGO
+    ============================================================ -->
+    <section id="catalogo" class="py-16 md:py-24 bg-gs-offwhite">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <p class="text-gs-gold font-semibold text-sm tracking-[0.2em] uppercase mb-3">Vitrine B2B</p>
+          <h2 class="font-serif text-3xl md:text-5xl font-bold text-gs-black mb-4">Catálogo Profissional Online</h2>
+          <p class="text-gray-600">Adicione os itens ao carrinho e finalize o pedido pelo WhatsApp.</p>
+        </div>
+
+        <!-- Busca + Filtros -->
+        <div class="mb-8">
+          <div class="mb-4">
+            <input id="search-input" type="search" placeholder="🔍 Buscar por nome ou descrição do produto..."
+                   class="w-full md:max-w-md mx-auto block px-5 py-3 rounded-full border border-gray-300 focus:border-gs-gold focus:ring-2 focus:ring-gs-gold/30 outline-none" />
+          </div>
+          <div id="filter-bar" class="flex flex-wrap justify-center gap-2">
+            <button type="button" data-cat="all" class="filter-btn bg-gs-black text-white text-sm font-semibold px-5 py-2 rounded-full transition">Todos</button>
+            <button type="button" data-cat="Alisamentos" class="filter-btn bg-white border border-gray-300 text-gray-700 text-sm font-semibold px-5 py-2 rounded-full transition hover:border-gs-gold">Alisamentos</button>
+            <button type="button" data-cat="Tratamento" class="filter-btn bg-white border border-gray-300 text-gray-700 text-sm font-semibold px-5 py-2 rounded-full transition hover:border-gs-gold">Tratamento</button>
+            <button type="button" data-cat="Lavatório" class="filter-btn bg-white border border-gray-300 text-gray-700 text-sm font-semibold px-5 py-2 rounded-full transition hover:border-gs-gold">Lavatório</button>
+            <button type="button" data-cat="Home Care" class="filter-btn bg-white border border-gray-300 text-gray-700 text-sm font-semibold px-5 py-2 rounded-full transition hover:border-gs-gold">Home Care</button>
+          </div>
+        </div>
+
+        <!-- Grid de produtos -->
+        <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+          <!-- Injetado via JS -->
+        </div>
+
+        <!-- Loader -->
+        <div id="loading" class="text-center py-12">
+          <p class="text-gray-500">Carregando catálogo...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DOBRA 4 — DEPOIMENTOS (Dinâmico via Google Sheets)
+    ============================================================ -->
+    <section id="parceiros" class="py-16 md:py-24 bg-gs-offwhite border-y border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <p class="text-gs-gold font-semibold text-sm tracking-[0.2em] uppercase mb-3">Prova Social</p>
+          <h2 class="font-serif text-3xl md:text-5xl font-bold text-gs-black mb-4">Parceira dos Profissionais de Alagoas</h2>
+        </div>
+
+        <!-- Container preenchido automaticamente pelo testimonials.js -->
+        <div id="testimonials-grid" class="grid md:grid-cols-3 gap-6">
+          <p class="col-span-full text-center text-gray-500 text-sm py-8">Carregando depoimentos...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DOBRA 4.5 — EVENTOS & PRESENÇA
+    ============================================================ -->
+    <section id="eventos" class="py-16 md:py-24 bg-gradient-to-b from-gs-offwhite to-white">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+
+        <!-- Cabeçalho da seção -->
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <p class="text-gs-gold font-semibold text-sm tracking-[0.2em] uppercase mb-3">Presença & Autoridade</p>
+          <h2 class="font-serif text-3xl md:text-5xl font-bold text-gs-black mb-4">Eventos GS Cosméticos</h2>
+          <p class="text-gray-600">Estamos presentes nos maiores encontros de beleza de Alagoas — levando lançamentos, demonstrações técnicas e condições exclusivas para profissionais.</p>
+        </div>
+
+        <!-- Destaque: próximo evento -->
+        <div id="event-featured" class="mb-12 hidden">
+          <!-- Injetado via JS -->
+        </div>
+
+        <!-- Grid de eventos -->
+        <div id="events-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Injetado via JS -->
+        </div>
+
+        <!-- Loader -->
+        <div id="events-loading" class="text-center py-12">
+          <p class="text-gray-500">Carregando eventos...</p>
+        </div>
+
+        <!-- CTA pós-seção -->
+        <div class="mt-14 text-center">
+          <p class="text-gray-600 mb-4">Quer saber onde a GS estará no próximo evento?</p>
+          <a href="https://wa.me/5582988021158?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20os%20pr%C3%B3ximos%20eventos%20da%20GS"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-gs-black text-white font-semibold px-8 py-3 rounded-full hover:bg-gs-gold hover:text-gs-black transition">
+            Receber Agenda de Eventos
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DOBRA 5 — CTA FINAL
+    ============================================================ -->
+    <section class="py-16 md:py-24 bg-gs-black text-white">
+      <div class="max-w-4xl mx-auto px-4 md:px-8 text-center">
+        <h2 class="font-serif text-3xl md:text-5xl font-bold mb-4">Pronto para elevar o padrão técnico do seu salão?</h2>
+        <p class="text-gray-300 mb-8 max-w-2xl mx-auto">Fale agora com um consultor comercial da GS Cosméticos Profissional ou finalize seu carrinho acima para receber condições especiais para profissionais.</p>
+        <a href="https://wa.me/5582988021158?text=Ol%C3%A1%2C%20quero%20falar%20com%20um%20consultor%20da%20GS%20Cosm%C3%A9ticos"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-gs-gold text-gs-black font-bold px-10 py-4 rounded-full hover:bg-white transition">
+          Falar com Consultor no WhatsApp Agora
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       RODAPÉ
+  ============================================================ -->
+  <footer class="bg-gs-dark text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 grid md:grid-cols-4 gap-8">
+      <div>
+        <p class="font-serif text-2xl font-bold text-white mb-2">GS<span class="text-gs-gold">.</span></p>
+        <p class="text-xs uppercase tracking-widest mb-4">Cosméticos Profissional</p>
+        <p class="text-sm">Distribuidora B2B de cosméticos capilares.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider">Navegação</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#porque" class="hover:text-gs-gold transition">Por que a GS?</a></li>
+          <li><a href="#catalogo" class="hover:text-gs-gold transition">Catálogo & Pedidos</a></li>
+          <li><a href="#parceiros" class="hover:text-gs-gold transition">Parceiros</a></li>
+          <li><a href="#eventos" class="hover:text-gs-gold transition">Eventos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider">Institucional</h4>
+        <p class="text-sm leading-relaxed">
+          GS Cosméticos e Representações Ltda<br />
+          CNPJ: 55.408.205/0001-00<br />
+          R MARIA JOSE ALVES DE LIMA, 09<br />
+          Bairro Antares, Maceió - AL
+        </p>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider">Contato</h4>
+        <a href="https://wa.me/5582988021158" target="_blank" rel="noopener noreferrer" class="text-gs-gold font-semibold hover:underline block mb-2">WhatsApp: (82) 98802-1158</a>
+        <p class="text-xs mt-4">© 2026 GS Cosméticos. Todos os direitos reservados.</p>
+        <p class="text-xs mt-4">Desenvolvido por José F. Silva DEV.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       CARRINHO LATERAL (DRAWER)
+  ============================================================ -->
+  <aside id="cart-drawer" class="fixed inset-y-0 right-0 w-full sm:w-[420px] bg-white shadow-2xl z-50 translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="flex items-center justify-between p-5 border-b">
+      <h3 class="font-serif text-xl font-bold">Meu Pedido</h3>
+      <button id="cart-close" type="button" aria-label="Fechar carrinho" class="text-gray-500 hover:text-black text-2xl leading-none">&times;</button>
+    </div>
+
+    <div id="cart-items" class="flex-1 overflow-y-auto p-5 space-y-4">
+      <p class="text-gray-500 text-sm text-center mt-8">Seu carrinho está vazio.</p>
+    </div>
+
+    <div class="border-t p-5 space-y-3 bg-white">
+      <div class="flex justify-between text-sm mb-4">
+        <span class="text-gray-500 font-medium">Total estimado:</span>
+        <span id="cart-total" class="font-bold text-gs-black text-lg">R$ 0,00</span>
+      </div>
+
+      <!-- Formulário de triagem atualizado -->
+      <div class="space-y-3">
+        <input id="client-name" type="text" placeholder="Solicitante do Pedido *" required
+               class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:border-gs-gold focus:ring-1 focus:ring-gs-gold outline-none text-sm transition" />
+
+        <input id="client-document" type="text" placeholder="CNPJ ou CPF *" required
+               class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:border-gs-gold focus:ring-1 focus:ring-gs-gold outline-none text-sm transition" />
+
+        <input id="client-professional" type="text" placeholder="Nome do Salão / Profissional *" required
+               class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:border-gs-gold focus:ring-1 focus:ring-gs-gold outline-none text-sm transition" />
+
+        <input id="client-location" type="text" placeholder="Bairro ou Cidade *" required
+               class="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:border-gs-gold focus:ring-1 focus:ring-gs-gold outline-none text-sm transition" />
+      </div>
+
+      <button id="send-order"
+              type="button"
+              class="w-full mt-4 bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 rounded-full transition shadow-md flex items-center justify-center gap-2">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Enviar Pedido no WhatsApp
+      </button>
+      <p class="text-[10px] text-gray-400 text-center mt-2">O pedido será formatado e enviado para (82) 98802-1158</p>
+    </div>
+  </aside>
+
+  <!-- Overlay -->
+  <div id="cart-overlay" class="fixed inset-0 bg-black/50 z-40 hidden"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/testimonials.js"></script>
+  <script src="assets/js/events.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>
